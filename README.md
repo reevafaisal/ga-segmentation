@@ -15,10 +15,10 @@ Evaluates the real-world performance of our Optos-based AI algorithm for automat
 
 <table>
   <tr>
-    <td><img src="<img width="762" height="758" alt="image" src="https://github.com/user-attachments/assets/503ca556-c2a8-44eb-8d8b-ec1ea42052f1" />
-"></td>
-    <td><img src="<img width="762" height="758" alt="image" src="https://github.com/user-attachments/assets/83bd5598-b255-4d1c-9493-5a3458f4b00b" />
-"></td>
+    <td><img width="762" height="758" alt="image" src="https://github.com/user-attachments/assets/4c201c0a-0cf0-4ed0-bae7-5be95608da4f" />
+</td>
+    <td><img width="762" height="758" alt="image" src="https://github.com/user-attachments/assets/3005855c-2c9a-46db-9c6a-de664d592ed6" />
+</td>
   </tr>
 </table>
 
