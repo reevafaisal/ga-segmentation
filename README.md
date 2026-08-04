@@ -22,6 +22,9 @@ Evaluates the real-world performance of our Optos-based AI algorithm for automat
   </tr>
 </table>
 
+*Note: The image above is NOT from our private dataset and is used here for demonstration purposes ONLY.*
+
+
 ### Contact
 
 Reeva Faisal — [rfaisal@wisc.edu](mailto:rfaisal@wisc.edu)
