@@ -1,4 +1,4 @@
-## Real World Validation of Optos AI Algorithm
+## Real World Validation of an Automated Algorithm to Measure GA Area in Wide Field Fundus Autofluorescence Images 
 
 Evaluates the real-world performance of our Optos-based AI algorithm for automated GA measurement using clinical images from a large tertiary care hospital prior to implementation in practice. 
 
