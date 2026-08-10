@@ -1,4 +1,4 @@
-## Geographic Atrophy Segmentation on Optos FAFs
+## Real World Validation of Optos AI Algorithm
 
 Evaluates the real-world performance of our Optos-based AI algorithm for automated GA measurement using clinical images from a large tertiary care hospital prior to implementation in practice. 
 
